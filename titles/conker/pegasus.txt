@@ -1,0 +1,27 @@
+# Conker's Bad Fur Day in Pegasus. make install copies this to game2pi's
+# Pegasus metafiles as "Conker.metadata.pegasus.txt". The art in media/Conker/
+# there was copied from the ES-DE scrape once; art of our own in art/ (Pegasus
+# names) replaces it. The collection line puts the game in GAMES (its launch
+# line is set in game2pi.metadata.pegasus.txt). Lists are one item per line.
+
+collection: GAMES
+
+game: Conker's Bad Fur Day
+file: /srv/GAMES/Conker.game/Conker.game
+developer: Rareware
+publisher: Rareware
+genre: Action / Adventure
+players: 1-4
+release: 2001-04-06
+rating: 100%
+description: Conker the Squirrel has had a really bad day. Too much partying, too much booze - and the result is predictable: a terrible hangover. What is less predictable, however, is the fact that Conker has no idea where he is. All he wants is to go home to his girlfriend Berri, but it seems that an unknown force has thrown him into another world. The ruler of said world, the dumb, but vicious Panther King, is having a serious problem: he has been just drinking milk when he discovered that the table in his throne room is missing one of its legs. Unable to solve the problem by himself, the enraged monarch sends for the mad weasel scientist, Professor Von Kriplespac, who suggests a red squirrel as a replacement for the table's lost leg. The Panther King sends his minions after Conker, who has to explore the bizarre world, deal with its eccentric characters, stay alive, and find a way to return home.
+assets.boxFront: media/Conker/boxFront.png
+assets.boxBack: media/Conker/boxBack.png
+assets.logo: media/Conker/logo.png
+assets.screenshot: media/Conker/screenshot.png
+assets.titlescreen: media/Conker/titlescreen.png
+assets.background: media/Conker/background.jpg
+assets.disc: media/Conker/disc.png
+assets.video: media/Conker/video.mp4
+tags:
+  platformer
