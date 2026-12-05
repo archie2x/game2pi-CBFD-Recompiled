@@ -32,8 +32,10 @@ at run time. Nothing is emulated.
   and pegasus-manual.txt) over ssh as the game2pi user. Pegasus's art was
   copied once from the ES-DE scrape; art of our own in titles/conker/art/
   (Pegasus names: boxFront.png, logo.png, ...) replaces it.
-- The launcher sets APP_FOLDER_PATH=$SAVES (settings, saves, mods including
-  the texture pack) and links the ROM there as conker.n64.us.1.0.z64.
+- The launcher sets APP_FOLDER_PATH=$SAVES (settings, saves, mods.json) and
+  links the ROM there as conker.n64.us.1.0.z64 and $SAVES/mods to the title
+  folder's mods/, which holds GameBeast92's 4K texture pack for every player.
+  mods/ is put there by hand and make install leaves it alone.
 - build/old-gamepi/ has gamepi's earlier scripts and build output. Reference only.
 
 ## Rules

@@ -62,3 +62,12 @@ One-off: ~/.config/ConkerRecompiled was copied to ~/.local/share/game2pi/Conker
 two ROM copies (conker.n64.us.1.0.z64 and rom_versions/). The old folder is
 untouched. Art copied into Pegasus once from the ES-DE scrape.
 Build d4eaeb66 installed; not yet started on this layout.
+
+## Mods in the title folder, 2026-12-04
+
+The texture pack (CONKER.BFD_HIRESTEXTURES, 830 MB) had been copied into
+game2pi's $SAVES/mods with the settings. It is game data for every player, so
+it moved to /srv/GAMES/Conker.game/mods, and the launcher links $SAVES/mods
+there. mods.json (which are enabled), settings and saves stay in $SAVES. A
+link to the whole folder rather than hard links per file, so a mod dropped
+into the title folder reaches every player.
